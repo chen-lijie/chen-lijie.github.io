@@ -1,4 +1,4 @@
-# jemdoc: menu{MENU}{index.html}, showsource, analytics{UA-31107207-1}
+# jemdoc: menu{MENU}{aboutme.html}, showsource, analytics{UA-31107207-1}
 = About Me
 
 ~~~
@@ -8,7 +8,7 @@
    
 I am currently a fourth year graduate student at MIT, and I am very fortunated to be advised by [https://people.csail.mit.edu/rrw/ Ryan Williams]. Prior to that, I received my bachelor's degree from [http://iiis.tsinghua.edu.cn/en/yaoclass/ Yao Class] at Tsinghua University.
 
-At Tsinghua University, I was advised by Prof. [http://iiis.tsinghua.edu.cn/~jianli/ Jian Li], working on [papersCat.html /Multi-Armed Bandits/]. During the Spring of 2016, I was visiting MIT, working under the supervision of Prof. [https://www.scottaaronson.com/ Scott Aaronson] on [papersCat.html /Quantum Complexity/].
+At Tsinghua University, I was advised by Prof. [http://iiis.tsinghua.edu.cn/~jianli/ Jian Li], working on [papersYear.html /Multi-Armed Bandits/]. During the Spring of 2016, I was visiting MIT, working under the supervision of Prof. [https://www.scottaaronson.com/ Scott Aaronson] on [papersYear.html /Quantum Complexity/].
 
 == Random Stuffs
 
