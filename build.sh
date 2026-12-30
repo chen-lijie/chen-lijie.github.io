@@ -1,7 +1,7 @@
 #!/bin/sh
 # Rebuild the pages after editing the .jemdoc files:  ./build.sh
 cd "$(dirname "$0")" || exit 1
-for p in index papersYear aboutme talks; do
+for p in index papersYear; do
   python3 -W ignore jemdoc.py -c mysite.conf "$p.jemdoc" || echo "failed: $p"
 done
 cp jemdoc.css site.js cs278-fall-2025/
